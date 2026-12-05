@@ -1,0 +1,130 @@
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --accent: #0044cc;
+  --accent-hover: #002d8a;
+  --border: #595959;
+  --surface: #f4f6f8;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--bg);
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* Skip Link for Keyboard Users */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  background: var(--accent);
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  position: static;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+/* High-Visibility Focus Outlines for Tab Navigation */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--accent);
+  font-weight: 600;
+  padding: 0.25rem 0;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+header, footer {
+  padding: 1rem 0;
+}
+
+header {
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 2rem;
+}
+
+footer {
+  border-top: 2px solid var(--border);
+  margin-top: 3rem;
+}
+
+aside {
+  background-color: var(--surface);
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--accent);
+  margin-top: 1.5rem;
+}
+
+/* Accessible Form Controls */
+fieldset {
+  border: 1px solid var(--border);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+legend {
+  font-weight: 700;
+  padding: 0 0.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+input, select, textarea {
+  font: inherit;
+  padding: 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+button {
+  background-color: var(--accent);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--accent-hover);
+}
